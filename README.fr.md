@@ -34,7 +34,6 @@ projet qui va avec, entre la maîtrise d’ouvrage et la maîtrise d’œuvre.
 Freelance depuis 2022 : des sites et des applis web pour des
 entreprises et des associations, du cahier des charges à la mise en ligne.
 Le soir : CTF (crypto, web, reverse), IA et algorithmique des graphes.
-
 ```
 
 ---

@@ -34,7 +34,6 @@ that sits between business owners and the dev side.
 Freelancing since 2022: websites and web apps for companies and
 associations, from the spec to the deploy.
 In the evenings: CTFs (crypto, web, reverse), AI and graph algorithms.
-
 ```
 
 ---
